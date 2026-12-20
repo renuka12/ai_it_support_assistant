@@ -1,0 +1,15 @@
+employee_id,full_name,email,department,job_title,location,manager_id,laptop_asset_tag,laptop_model,vpn_access,account_status
+EMP1001,Aisha Rahman,aisha.rahman@renix.example,Finance,Financial Analyst,London,EMP1010,LT-4401,Dell Latitude 7440,yes,active
+EMP1002,Daniel Okafor,daniel.okafor@renix.example,Engineering,Backend Engineer,Bengaluru,EMP1011,LT-4402,MacBook Pro 14 M3,yes,active
+EMP1003,Priya Nair,priya.nair@renix.example,Human Resources,HR Business Partner,Bengaluru,EMP1012,LT-4403,Lenovo ThinkPad T14,yes,active
+EMP1004,Marco Bianchi,marco.bianchi@renix.example,Sales,Account Executive,Milan,EMP1013,LT-4404,Dell Latitude 5440,yes,active
+EMP1005,Sofia Martins,sofia.martins@renix.example,Marketing,Content Strategist,Lisbon,EMP1013,LT-4405,MacBook Air 13 M2,no,active
+EMP1010,Grace Liu,grace.liu@renix.example,Finance,Finance Manager,London,,LT-4410,Dell Latitude 7440,yes,active
+EMP1011,Tomás Herrera,tomas.herrera@renix.example,Engineering,Engineering Manager,Madrid,,LT-4411,MacBook Pro 16 M3,yes,active
+EMP1012,Hannah Becker,hannah.becker@renix.example,Human Resources,HR Director,Berlin,,LT-4412,Lenovo ThinkPad X1 Carbon,yes,active
+EMP1013,Kwame Mensah,kwame.mensah@renix.example,Sales,Sales Director,Accra,,LT-4413,Dell XPS 13,yes,active
+EMP1024,Ravi Kumar,ravi.kumar@renix.example,Engineering,Data Engineer,Bengaluru,EMP1011,LT-4424,Lenovo ThinkPad T14s,yes,active
+EMP1025,Emily Clarke,emily.clarke@renix.example,Operations,Operations Coordinator,Manchester,EMP1012,LT-4425,HP EliteBook 840,yes,active
+EMP1026,Yuki Tanaka,yuki.tanaka@renix.example,Engineering,QA Engineer,Tokyo,EMP1011,LT-4426,MacBook Pro 14 M3,yes,active
+EMP1027,Lucas Moreau,lucas.moreau@renix.example,Legal,Legal Counsel,Paris,EMP1012,LT-4427,Lenovo ThinkPad T14,no,active
+EMP1030,Fatima Zahra,fatima.zahra@renix.example,Customer Support,Support Specialist,Casablanca,EMP1013,LT-4430,HP ProBook 450,yes,suspended

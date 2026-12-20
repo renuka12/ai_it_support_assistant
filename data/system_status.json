@@ -1,0 +1,13 @@
+{
+  "last_updated": "2026-12-04T08:30:00Z",
+  "services": [
+    {"service_id": "vpn", "name": "Corporate VPN (GlobalProtect)", "aliases": ["vpn", "globalprotect", "remote access"], "category": "vpn", "status": "degraded", "message": "Intermittent disconnections for users connecting via the APAC gateway. Workaround: select the 'EU-West' gateway manually.", "incident_id": "INC-7781"},
+    {"service_id": "email", "name": "Email (Outlook / Exchange Online)", "aliases": ["email", "outlook", "exchange", "mail"], "category": "email", "status": "operational", "message": "All systems normal.", "incident_id": null},
+    {"service_id": "sso", "name": "Single Sign-On (Okta)", "aliases": ["sso", "okta", "login", "mfa"], "category": "password", "status": "operational", "message": "All systems normal.", "incident_id": null},
+    {"service_id": "teams", "name": "Microsoft Teams", "aliases": ["teams", "chat", "video call", "meetings"], "category": "software", "status": "operational", "message": "All systems normal.", "incident_id": null},
+    {"service_id": "fileshare", "name": "Shared Drives (SharePoint)", "aliases": ["shared drive", "sharepoint", "file share", "onedrive"], "category": "access", "status": "operational", "message": "All systems normal.", "incident_id": null},
+    {"service_id": "wifi", "name": "Office Wi-Fi", "aliases": ["wifi", "wi-fi", "wireless", "network", "internet"], "category": "network", "status": "outage", "message": "Wi-Fi outage on floors 3-4 of the Bengaluru office due to a failed access point controller. Use wired ports or the 'Renix-Guest' network until resolved. ETA 14:00 IST.", "incident_id": "INC-7790"},
+    {"service_id": "printing", "name": "Print Services", "aliases": ["printer", "printing", "print"], "category": "printer", "status": "operational", "message": "All systems normal.", "incident_id": null},
+    {"service_id": "hr_portal", "name": "HR Portal (Workday)", "aliases": ["hr portal", "workday", "payslip", "leave"], "category": "software", "status": "maintenance", "message": "Scheduled maintenance 2026-12-06 22:00-02:00 UTC. The portal will be read-only.", "incident_id": "CHG-1203"}
+  ]
+}

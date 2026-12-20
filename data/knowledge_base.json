@@ -1,0 +1,273 @@
+[
+  {
+    "article_id": "KB-001",
+    "title": "How to reset your VPN password",
+    "category": "vpn",
+    "tags": [
+      "vpn",
+      "password",
+      "reset",
+      "globalprotect",
+      "remote access",
+      "forgot"
+    ],
+    "summary": "Your VPN uses your corporate (Okta) password. Resetting it through the self-service portal updates VPN access within 15 minutes.",
+    "steps": [
+      "Go to https://passwords.renix.example and choose 'Forgot password'.",
+      "Verify your identity with your Okta Verify push or SMS code.",
+      "Choose a new password (min. 14 characters, not one of your last 10).",
+      "Wait up to 15 minutes for the change to sync to the VPN gateway.",
+      "Open GlobalProtect, click 'Refresh connection' and sign in with the new password."
+    ],
+    "escalation": "If the portal says your account is locked or you no longer have your MFA device, raise a ticket in the 'password' category.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-002",
+    "title": "Troubleshooting VPN connection problems",
+    "category": "vpn",
+    "tags": [
+      "vpn",
+      "not working",
+      "cannot connect",
+      "disconnect",
+      "globalprotect",
+      "slow",
+      "gateway"
+    ],
+    "summary": "Most VPN failures are caused by an expired session, the wrong gateway or local network restrictions.",
+    "steps": [
+      "Check the IT system status page for any VPN incidents.",
+      "Confirm your internet works without VPN (open a public website).",
+      "In GlobalProtect, open Settings > Gateway and select 'EU-West' or the gateway nearest to you.",
+      "Sign out of GlobalProtect, quit the app fully, reopen it and sign in again.",
+      "Restart your laptop if the client shows 'Connecting...' for more than 2 minutes.",
+      "Hotel or guest networks may block VPN; try a mobile hotspot to confirm."
+    ],
+    "escalation": "If the VPN still fails after these steps, raise a ticket with the exact error message and the gateway you tried.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-003",
+    "title": "Laptop running slow or overheating",
+    "category": "laptop",
+    "tags": [
+      "laptop",
+      "slow",
+      "overheating",
+      "hot",
+      "fan",
+      "performance",
+      "freeze"
+    ],
+    "summary": "Performance issues are usually caused by pending updates, too many startup apps or blocked air vents.",
+    "steps": [
+      "Save your work and restart the laptop (do not just close the lid).",
+      "Install pending updates from Software Center / Company Portal.",
+      "Close unused browser tabs and apps; check Task Manager / Activity Monitor for high CPU usage.",
+      "Keep the laptop on a hard, flat surface so the vents are not blocked.",
+      "Make sure at least 15% of disk space is free."
+    ],
+    "escalation": "If the laptop shuts down from overheating or is still slow after updates, raise a 'laptop' ticket; a technician may need to inspect the hardware.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-004",
+    "title": "Laptop will not turn on or boot",
+    "category": "laptop",
+    "tags": [
+      "laptop",
+      "won't turn on",
+      "boot",
+      "black screen",
+      "power",
+      "battery",
+      "dead"
+    ],
+    "summary": "A laptop that will not start is often a drained battery or a stuck power state.",
+    "steps": [
+      "Connect the original charger and wait 15 minutes before trying again.",
+      "Hold the power button for 20 seconds to force a full power reset, then press it once.",
+      "Disconnect all docks, USB devices and external monitors and try again.",
+      "If you see a BitLocker recovery screen, do not guess the key; contact the service desk."
+    ],
+    "escalation": "If the laptop still does not start, raise a high-priority 'laptop' ticket. A loan laptop can be issued from the IT desk.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-005",
+    "title": "Outlook not syncing email or calendar",
+    "category": "email",
+    "tags": [
+      "email",
+      "outlook",
+      "sync",
+      "calendar",
+      "mailbox",
+      "not receiving"
+    ],
+    "summary": "Sync problems are usually fixed by refreshing the Outlook profile or clearing the offline cache.",
+    "steps": [
+      "Check the system status page for Email incidents.",
+      "Confirm Outlook shows 'Connected to: Microsoft Exchange' in the bottom bar.",
+      "Close Outlook, reopen it and press Send/Receive All Folders.",
+      "Check webmail at https://outlook.office.com; if mail appears there, the issue is local.",
+      "Remove and re-add the account under File > Account Settings (Windows) or Preferences > Accounts (Mac)."
+    ],
+    "escalation": "If webmail is also missing messages, raise an 'email' ticket.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-006",
+    "title": "Unlocking your account or resetting a forgotten password",
+    "category": "password",
+    "tags": [
+      "password",
+      "locked out",
+      "account locked",
+      "forgot password",
+      "reset",
+      "login"
+    ],
+    "summary": "Accounts lock after 5 failed sign-in attempts and unlock automatically after 30 minutes, or immediately via self-service.",
+    "steps": [
+      "Go to https://passwords.renix.example and choose 'Unlock account'.",
+      "Verify with Okta Verify or your registered phone number.",
+      "If you changed your password recently, sign in to your laptop while connected to the office network or VPN so cached credentials update.",
+      "Update the saved password on your phone's mail app to avoid re-locking."
+    ],
+    "escalation": "If you cannot verify your identity, raise a 'password' ticket; the service desk will verify you by video call.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-007",
+    "title": "Setting up or replacing your MFA device (Okta Verify)",
+    "category": "password",
+    "tags": [
+      "mfa",
+      "okta",
+      "authenticator",
+      "new phone",
+      "2fa",
+      "two-factor"
+    ],
+    "summary": "You need a registered MFA device to sign in to company applications.",
+    "steps": [
+      "Install Okta Verify on your new phone.",
+      "Sign in to https://renix.okta.example from a device that is still signed in.",
+      "Go to Settings > Security Methods > Okta Verify > Set up another.",
+      "Scan the QR code with the new phone, then remove the old device."
+    ],
+    "escalation": "If you lost your only MFA device, raise a 'password' ticket for an identity-verified reset.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-008",
+    "title": "Connecting to office Wi-Fi",
+    "category": "network",
+    "tags": [
+      "wifi",
+      "wi-fi",
+      "wireless",
+      "network",
+      "internet",
+      "office"
+    ],
+    "summary": "Company laptops connect automatically to 'Renix-Corp' using a device certificate.",
+    "steps": [
+      "Check the system status page for Wi-Fi incidents in your office.",
+      "Turn Wi-Fi off and on, then select 'Renix-Corp'.",
+      "If prompted for credentials, do not enter your password; the certificate should be used. Choose 'Cancel' and restart.",
+      "Visitors and personal devices should use 'Renix-Guest'."
+    ],
+    "escalation": "If 'Renix-Corp' rejects your laptop, raise a 'network' ticket; the device certificate may need re-enrolment.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-009",
+    "title": "Requesting and installing software",
+    "category": "software",
+    "tags": [
+      "software",
+      "install",
+      "application",
+      "license",
+      "request",
+      "app"
+    ],
+    "summary": "Approved software can be installed yourself from Company Portal; other software needs a request.",
+    "steps": [
+      "Open Company Portal (Windows) or Self Service (Mac).",
+      "Search for the application and click Install.",
+      "If it is not listed, raise a 'software' ticket with the application name, version and business justification."
+    ],
+    "escalation": "Paid licences require manager approval, which is requested automatically when the ticket is raised.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-010",
+    "title": "Microsoft Teams audio or video problems",
+    "category": "software",
+    "tags": [
+      "teams",
+      "audio",
+      "microphone",
+      "camera",
+      "video",
+      "headset",
+      "meeting"
+    ],
+    "summary": "Most Teams audio problems come from the wrong device being selected.",
+    "steps": [
+      "In Teams, open Settings > Devices and select the correct speaker, microphone and camera.",
+      "Make a test call from Settings > Devices > Make a test call.",
+      "Close other apps that might use the camera (Zoom, browser tabs).",
+      "Update Teams from your profile menu > Check for updates."
+    ],
+    "escalation": "If the headset is faulty, raise a 'phone' ticket for a replacement.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-011",
+    "title": "Requesting access to a shared drive or SharePoint site",
+    "category": "access",
+    "tags": [
+      "access",
+      "shared drive",
+      "sharepoint",
+      "permission",
+      "folder",
+      "onedrive"
+    ],
+    "summary": "Access to shared drives is granted by the site owner and approved by your manager.",
+    "steps": [
+      "Open the site link and click 'Request access' if offered.",
+      "If no request option appears, raise an 'access' ticket with the site URL and the level of access (read or edit).",
+      "Your manager will receive an approval request automatically."
+    ],
+    "escalation": "Access requests are typically completed within 1 business day after approval.",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "article_id": "KB-012",
+    "title": "Printer not printing or paper jams",
+    "category": "printer",
+    "tags": [
+      "printer",
+      "print",
+      "scan",
+      "jam",
+      "toner",
+      "queue"
+    ],
+    "summary": "Office printers use the 'Renix-Print' secure queue.",
+    "steps": [
+      "Make sure you send jobs to 'Renix-Print' and release them at the printer with your badge.",
+      "Clear the jam following the diagram on the inside of the printer door.",
+      "Remove and re-add 'Renix-Print' from Settings > Printers.",
+      "For toner replacement, contact the office facilities desk."
+    ],
+    "escalation": "If the printer shows a hardware error code, raise a 'printer' ticket with the printer name (e.g. MFP-02) and the code.",
+    "last_reviewed": "2026-11-15"
+  }
+]
